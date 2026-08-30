@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Evolution of Time | Hackathon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cinematic Overlays -->
+    <div class="cinematic-vignette"></div>
+    <div class="film-grain"></div>
+
+    <!-- Intro -->
+    <section class="scene" id="intro">
+        <div class="intro-titles">
+            <h1 class="fade-text">The Evolution</h1>
+            <h1 class="fade-text delay">Of Time</h1>
+            <p class="scroll-prompt">Scroll to begin</p>
+        </div>
+
+        
+    </section>
+
+    <!-- Main Container -->
+    <main class="story-container">
+
+        <!-- Stage 1: Sundial -->
+        <section class="scene" id="scene-sundial">
+            <div class="parallax-layer background">
+                <div class="horizon-line"></div>
+                <div class="sun-flare"></div>
+            </div>
+            
+            <!-- 3D Wrapper for Hover Physics -->
+            <div class="parallax-layer midground clock-wrapper interactive-3d">
+                <div class="sundial-base">
+                    <div class="monolith-gnomon"></div>
+                    <div class="dramatic-shadow"></div>
+                </div>
+            </div>
+
+            <div class="parallax-layer foreground text-layer left-align">
+                <div class="cinematic-typography">
+                    <h2>01. The Shadow</h2>
+                    <p>1500 BCE. The earth became our first clock. Move your cursor to shift the sun and cast real-time shadows.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stage 2: Hourglass -->
+        <section class="scene" id="scene-hourglass">
+            <div class="parallax-layer background">
+                <div class="dust-particles"></div>
+            </div>
+
+            <div class="parallax-layer midground clock-wrapper interactive-3d">
+                <div class="hourglass">
+                    <div class="hourglass-frame top"></div>
+                    <div class="hourglass-glass"></div>
+                    <div class="glowing-sand-top"></div>
+                    <div class="sand-fall-beam"></div>
+                    <div class="glowing-sand-bottom"></div>
+                    <div class="hourglass-frame bottom"></div>
+                </div>
+            </div>
+
+            <div class="parallax-layer foreground text-layer right-align">
+                <div class="cinematic-typography">
+                    <h2>02. The Flow</h2>
+                    <p>Independent of the cosmos. Humanity captured time in a vessel, isolating duration from the sun.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stage 3: Mechanical Clock -->
+        <section class="scene" id="scene-pendulum">
+            <div class="parallax-layer background">
+                <div class="giant-gear gear-1"></div>
+                <div class="giant-gear gear-2"></div>
+            </div>
+
+            <div class="parallax-layer midground clock-wrapper interactive-3d">
+                <div class="mechanical-clock">
+                    <div class="clock-hand hour" id="mech-hour"></div>
+                    <div class="clock-hand minute" id="mech-minute"></div>
+                    <div class="clock-hand second" id="mech-second"></div>
+                    <div class="clock-center"></div>
+                    <div class="glass-dome"></div>
+                </div>
+                <div class="pendulum-shaft"></div>
+                <div class="heavy-brass-weight"></div>
+            </div>
+
+            <div class="parallax-layer foreground text-layer left-align">
+                <div class="cinematic-typography">
+                    <h2>03. The Rhythm</h2>
+                    <p>1656. Mechanics sliced time into exact seconds. This clock displays your current local time.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stage 4: Digital Era -->
+        <section class="scene" id="scene-digital">
+            <div class="parallax-layer background">
+                <div class="cyber-grid"></div>
+                <div class="particle-field"></div>
+            </div>
+
+            <div class="parallax-layer midground clock-wrapper interactive-3d">
+                <div class="digital-clock">
+                    <div class="holographic-display">
+                        <span class="glitch-time" id="digital-time">00:00:00</span>
+                    </div>
+                    <div class="holo-ring"></div>
+                    <div class="holo-ring"></div>
+                </div>
+            </div>
+
+            <div class="parallax-layer foreground text-layer right-align">
+                <div class="cinematic-typography">
+                    <h2>04. The Pulse</h2>
+                    <p>The modern era. Gears replaced by electrons. Time is pure, synchronized data.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
